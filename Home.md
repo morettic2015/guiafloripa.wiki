@@ -20,6 +20,10 @@ https://morettic.com.br
 
 https://experienciasdigitais.com.br
 
+## Webservices Routes
+
+[REST URL PARAMETERS](https://github.com/morettic2015/guiafloripa/wiki/Webservices-REST-JSON)
+
 ## Version
 
 Beta 1 2017
