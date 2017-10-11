@@ -1,0 +1,1 @@
+@Copyright 2017, [Experiências Digitais](https://experienciasdigitais.com.br)
