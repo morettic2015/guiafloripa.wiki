@@ -1,5 +1,7 @@
 # Project Name
 
+![GuiaAPP](https://app.guiafloripa.com.br/wp-content/uploads/2017/08/guiafloripa-marca-Branco-01.png)
+
 ## Guia Floripa APP Backend
 
 [Guia Floripa APP](https://app.guiafloripa.com.br)
