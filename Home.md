@@ -14,6 +14,10 @@ Download: https://play.google.com/store/apps/details?id=br.com.morettic.guiaflor
 
 Extract Events from Remote Wordpress Database and Create Structured Information on Schema for JSON Export.
 
+## Screenshots
+
+ ![APP](https://app.guiafloripa.com.br/wp-content/uploads/2017/10/moto-x.png)
+
 ## Author
 
 https://morettic.com.br
