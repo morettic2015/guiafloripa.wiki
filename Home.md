@@ -52,6 +52,10 @@ android@morettic.com.br
 
 For more information on the license summary topics
 
+##Full Stack
+
+[![StackShare](https://img.shields.io/badge/tech-stack-0690fa.svg?style=flat)](https://stackshare.io/morettic2015/guiafloripaapp)
+
 ### Guia Floripa APP - Floripa na Palma da Mão - Terms and conditions
 
 Preamble: This Agreement, signed on Oct 16, 2017 (hereinafter: Effective Date) governs the relationship between MORETTIC, a Business Entity, (hereinafter: Licensee) and MORETTIC, whose principal place of business is R General Bittencourt, 397 (hereinafter: Licensor). This Agreement sets the terms, rights, restrictions and obligations on using Guia Floripa APP - Floripa na Palma da Mão (hereinafter: The Software) created and owned by Licensor, as detailed herein
